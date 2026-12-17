@@ -11,7 +11,7 @@ const GAMES = [
 
   {
     url: "https://www.roblox.com/games/120500302070128/EVERWIND",
-    role: "Head Developer",
+    role: "Co-Owner & Head Developer",
     name: "Everwind",
     since: 1782345600,
     icon: "assets/icons/everwind.png",
